@@ -1,0 +1,8 @@
+
+{
+  "name": "ComponentID Pro",
+  "description": "Professional tool for identifying electronic components by markings, package type, or photos using advanced AI analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
